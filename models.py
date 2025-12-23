@@ -1,0 +1,9 @@
+users = {}
+groups = {}
+expenses = []
+settlements = []
+
+counters = {
+    "user_id": 1,
+    "group_id": 1
+}
